@@ -66,6 +66,8 @@ To add a named range:
 
 ![Named Range Option](.gitbook/assets/named_range_context_option.png)
 
+* Click the arrow in the navigation input field to the left of the formula editor and select _Named Ranges_ at the top of the list.
+
 2\) In the opened popup specify the desired name and add cells that will be included in the range in one of the ways below:
 
 * Type the reference to the range as a pair of the starting and ending cells as A2:A5
@@ -84,6 +86,30 @@ You can navigate between ranges using the dropdown list from the navigation inpu
 <figure><img src=".gitbook/assets/range_select.png" alt=""><figcaption><p>Named Ranges List</p></figcaption></figure>
 
 Note that this list will contain only ranges with the entire book scope or the current worksheet.
+
+### Adding Named Range from Navigation Input
+
+You can also add a named range without opening the popup:
+
+1\) Select the cells that you want to include in the range.
+
+2\) Type the range name in the navigation input field to the left of the formula editor.
+
+_Adding a range named New\_range for cells C4-D6_
+
+![Adding Named Range from Navigation Input](.gitbook/assets/named_range_navigation_input.png)
+
+3\) Press **Enter**.
+
+The new range gets the entire book scope, so you can use it on any sheet. To limit the range to one sheet, change its scope in the _Named ranges_ popup.
+
+The range name can contain letters and the underscore, but no digits or spaces. If a range with the same name already exists, or the name is a cell reference like B2, Spreadsheet selects these cells instead of adding a new range.
+
+Spreadsheet doesn't add the range and shows an error message in the following cases:
+
+* no cells are selected
+* more than one area is selected
+* the name contains invalid characters
 
 ### Using Named Range in Formulas
 
@@ -109,3 +135,19 @@ To make changes in an existing named range:
 * To delete the range, click the "basket" icon.
 
 ![Editing Icons for Named Range](.gitbook/assets/named_range_edit_icons.png)
+
+### Finding Named Range in Spreadsheet
+
+If you don't remember which cells a named range includes or which sheet it's on, you can find the range in the spreadsheet:
+
+1\) Open the _Named Ranges_ popup in one of the ways described in [Adding Named Range](#adding-named-range).
+
+2\) Click the "magnifier" icon in the line with the necessary range.
+
+Spreadsheet switches to the sheet with the range, scrolls to it and selects its cells. The popup stays open, so you can check other ranges the same way. To see the cells hidden behind the popup, drag the popup by its header.
+
+_Finding the range named Asia_
+
+![Finding Named Range in Spreadsheet](.gitbook/assets/named_range_find.png)
+
+Note that the selection also fills the **Range** field of the popup with the address of the found range. If you were adding or editing a range at that moment, check the **Range** field before you click **Save**.
