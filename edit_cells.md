@@ -414,9 +414,17 @@ The results of search are rendered in the lower part of the dialog window.
 
 You can adjust the following searching criteria:
 
-* search for data within a sheet or the whole book
+* search for data within a sheet, the whole book or a range of cells
 * search among values or formulas
 * search for results that match the case and/or match the entire cell contents
+
+To search in a range of cells:
+
+* select **Range** in the **Within** field
+* click the **Range** field and select the cells in the sheet; the field shows the range reference, for example, `Sheet1!A1:C10`. You can also type the reference into the field
+* click the **Find all** or **Find next** button
+
+Spreadsheet searches only in the specified range. The **Replace all** button also changes data only in this range.
 
 To replace data in a cell:
 
