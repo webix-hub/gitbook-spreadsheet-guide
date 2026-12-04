@@ -58,15 +58,15 @@ To add a named range:
 
 1\) Choose one of the ways below:
 
-* Click the **Named Ranges** button in the **Edit** section.
+* Click the **Named ranges** button in the **Edit** section.
 
 ![Named Ranges Button](.gitbook/assets/named_ranges_button.png)
 
-* Right-click any cell and select the _Named Ranges_ option in the context menu.
+* Right-click any cell and select the _Named ranges_ option in the context menu.
 
 ![Named Range Option](.gitbook/assets/named_range_context_option.png)
 
-* Click the arrow in the navigation input field to the left of the formula editor and select _Named Ranges_ at the top of the list.
+* Click the arrow in the navigation input field to the left of the formula editor and select _Named ranges_ at the top of the list.
 
 2\) In the opened popup specify the desired name and add cells that will be included in the range in one of the ways below:
 
@@ -125,7 +125,7 @@ As a result, the values of the cells F2-F4 are summed up.
 
 To make changes in an existing named range:
 
-1\) Click the **Named Ranges** button
+1\) Click the **Named ranges** button
 
 ![Named Ranges Button](.gitbook/assets/named_ranges_button.png)
 
@@ -140,7 +140,7 @@ To make changes in an existing named range:
 
 If you don't remember which cells a named range includes or which sheet it's on, you can find the range in the spreadsheet:
 
-1\) Open the _Named Ranges_ popup in one of the ways described in [Adding Named Range](#adding-named-range).
+1\) Open the _Named ranges_ popup in one of the ways described in [Adding Named Range](#adding-named-range).
 
 2\) Click the "magnifier" icon in the line with the necessary range.
 
