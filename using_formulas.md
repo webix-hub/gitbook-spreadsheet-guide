@@ -73,7 +73,7 @@ To add a named range:
 * Type the reference to the range as a pair of the starting and ending cells as A2:A5
 * Select a range of cells in a sheet and the reference will appear in the input automatically
 
-_Adding a range named Total for cells F2-F4_
+_Adding a range named Delta for cells E3-E7_
 
 ![Named Range Popup](.gitbook/assets/named_range_popup.png)
 
@@ -103,7 +103,7 @@ _Adding a range named New\_range for cells C4-D6_
 
 The new range gets the entire book scope, so you can use it on any sheet. To limit the range to one sheet, change its scope in the _Named ranges_ popup.
 
-The range name can contain letters and the underscore, but no digits or spaces. If a range with the same name already exists, or the name is a cell reference like B2, Spreadsheet selects these cells instead of adding a new range.
+The range name can contain letters and the underscore, but no digits or spaces. Range names aren't case-sensitive: Asia and ASIA refer to the same range. If a range with the same name already exists, or the name is a cell reference like B2, Spreadsheet selects these cells instead of adding a new range.
 
 Spreadsheet doesn't add the range and shows an error message in the following cases:
 
@@ -113,7 +113,7 @@ Spreadsheet doesn't add the range and shows an error message in the following ca
 
 ### Using Named Range in Formulas
 
-After a named range is added into a list, you can use it as an argument in a function/formula. The image below shows how the _Total\_range for cells F2-F4 is used in the \_SUM_ function:
+After a named range is added into a list, you can use it as an argument in a function/formula. For example, the image below shows how a range named _Total_ for cells F2-F4 is used in the _SUM_ function:
 
 ![Using Named Range in Function](.gitbook/assets/using_named_range.png)
 
