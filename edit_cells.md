@@ -190,16 +190,27 @@ It's really easy to do:
 
 ![Add Dropdown](.gitbook/assets/add_cell_editor.png)
 
-3\) In the appeared popup add the range of cells the values of which will be used as options of the dropdown menu. There are two ways for that:
+3\) In the appeared popup, choose where the options of the dropdown list come from in the **Data source** field:
 
-* Type the reference to the range as a pair of the starting and ending cells as A2:A5
-* Select a range of cells in a sheet and the reference will appear in the input automatically
-
-4\) To add an empty option to your list, check the **Empty** **option** checkbox.
+* **Range** - the values of a range of cells. Type the reference to the range as a pair of the starting and ending cells as A2:A5, or select a range of cells in a sheet and the reference will appear in the input automatically.
 
 <figure><img src=".gitbook/assets/add_dropdown_spreadsheet.png" alt=""><figcaption><p>Add Dropdown Popup</p></figcaption></figure>
 
-5\) Click the **Save** button to add a dropdown list into a cell.
+* **List of values** - the options you type.
+
+<figure><img src=".gitbook/assets/add_dropdown_list.png" alt=""><figcaption><p>List of Values</p></figcaption></figure>
+
+To add options, type an option into the **Data** field and click the plus icon to add a field for the next option. To remove an option, click the minus icon next to it.
+
+<figure><img src=".gitbook/assets/add_dropdown_list_options.png" alt=""><figcaption><p>Adding Options</p></figcaption></figure>
+
+Repeated values are shown in the dropdown list only once.
+
+4\) To add an empty option to your list, check the **Empty** **option** checkbox.
+
+5\) To sort the options in ascending order, check the **Sort options** checkbox. Leave it unchecked to keep the options in their original order.
+
+6\) Click the **Save** button to add a dropdown list into a cell.
 
 ### Removing Filters and Dropdown Lists
 
