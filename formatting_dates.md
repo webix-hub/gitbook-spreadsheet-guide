@@ -43,7 +43,7 @@ These are the allowed characters for a date format string:
   * "mm" - the month as a number with a leading zero (01 to 12);
   * "mmm" - the month as an abbreviation (Jan to Dec);
   * "mmmm" - the month as a full name (January to December);
-  * "mmmmm" - interpreted by Webix as "mmmm"
+  * "mmmmm" - the month as the first letter of its name (J for January);
   * "d" - the day as a number without a leading zero (1 to 31);
   * "dd" - the day as a number with a leading zero (01 to 31);
   * "ddd" - the day as an abbreviation (Sun to Sat);
@@ -51,9 +51,9 @@ These are the allowed characters for a date format string:
 * the time part:
   * "h" - the hour based on the 24-hour clock (0 to 23);
   * "hh" - the hour based on the 24-hour clock with a leading zero (00 to 23);
-  * "m"- interpreted by Webix as "mm"
+  * "m" - the minute as a number without a leading zero (0 to 59);
   * "mm" - the minute as a number with a leading zero (00 to 59);
-  * "s" - interpreted by Webix as "ss"
+  * "s" - the second as a number without a leading zero (0 to 59);
   * "ss" - the second as a number with a leading zero (00 to 59);
   * "AM/PM" - switches to the 12-hour clock and displays AM or PM accordingly.
 
@@ -61,7 +61,13 @@ These are the allowed characters for a date format string:
 
 ## Displaying Milliseconds
 
-To display milliseconds, add **.000** at the end of the time format:
+To display milliseconds, add one of the following codes at the end of the time format:
+
+* ".0" - milliseconds as a one-digit number, rounded (0 to 9);
+* ".00" - milliseconds as a two-digit number with a leading zero, rounded (00 to 99);
+* ".000" - milliseconds as a three-digit number with a leading zero (000 to 999).
+
+For example:
 
 ```
 hh:mm:ss.000
