@@ -301,9 +301,17 @@ To insert a graph into a cell:
 
 * choose the type of the line
 * set the cell range
-* select the color of the graph (except for the Pie type) or two colors (for positive and negative values) for the Bar type
+* select the color of the graph or two colors (for positive and negative values) for the Bar type
 
 ![Add Sparkline Popup](.gitbook/assets/add_graph_popup.png)
+
+For the Pie type, the color is optional. By default, the color isn't set and the sections of the graph get the colors of the standard palette:
+
+![Pie Sparkline with Standard Palette](.gitbook/assets/sparkline_pie_default_colors.png)
+
+If you select a color, the sections get the shades of this color:
+
+![Pie Sparkline with Set Color](.gitbook/assets/sparkline_pie_set_color.png)
 
 4\) Click the **Save** button to apply changes.
 
