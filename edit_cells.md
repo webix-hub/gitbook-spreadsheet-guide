@@ -316,7 +316,7 @@ To insert a graph into a cell:
 
 ![Add Sparkline Popup](.gitbook/assets/add_graph_popup.png)
 
-For the Pie type, the color is optional. By default, the color isn't set and the sections of the graph get the colors of the standard palette:
+For the Pie and Donut types, the color is optional. By default, the color isn't set and the sections of the graph get the colors of the standard palette:
 
 ![Pie Sparkline with Standard Palette](.gitbook/assets/sparkline_pie_default_colors.png)
 
